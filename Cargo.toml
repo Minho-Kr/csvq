@@ -1,0 +1,30 @@
+[package]
+name = "csvq"
+version = "0.1.0"
+edition = "2021"
+authors = ["Minho"]
+description = "Look at, summarize and query CSV files from the terminal: TUI viewer, column stats, a small SQL dialect, charts, and auto-detection of delimiter, encoding (UTF-8/CP949) and header"
+license = "LicenseRef-Proprietary"
+repository = "https://github.com/Minho-Kr/csvq"
+publish = false
+
+[lib]
+name = "csvq"
+path = "src/lib.rs"
+
+[[bin]]
+name = "csvq"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+encoding_rs = "0.8"
+ratatui = "0.29"
+serde_json = { version = "1", features = ["preserve_order"] }
+unicode-width = "0.2"
+
+[profile.release]
+strip = true
+lto = true
