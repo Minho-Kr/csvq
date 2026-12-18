@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Look at, summarize and query CSV files from the terminal: TUI viewer, column stats, a small SQL dialect, charts, and auto-detection of delimiter, encoding (UTF-8/CP949) and header"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/csvq"
 publish = false
 
